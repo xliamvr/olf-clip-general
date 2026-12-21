@@ -1,0 +1,40 @@
+{
+  "repo": "olf-clip-general",
+  "skill": "olf_clip_general",
+  "pillar": "GENERAL",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "aspect": "9:16",
+    "fps": "source_or_30",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "loudness_lufs": -14,
+    "true_peak_dbtp": -1.5,
+    "faststart": true
+  },
+  "safe_zone": {
+    "top_pct": 14,
+    "bottom_pct": 22,
+    "side_px": 60
+  },
+  "hook_banner_max_words": 7,
+  "duration_s": [
+    20,
+    60
+  ],
+  "layout": [
+    "crop",
+    "follow",
+    "blur",
+    "stack"
+  ],
+  "caption_words_per_group": 3,
+  "routing": [
+    "podcast",
+    "gaming",
+    "promo",
+    "edufaceless",
+    "general"
+  ]
+}
